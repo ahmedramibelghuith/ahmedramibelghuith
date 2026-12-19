@@ -1,18 +1,29 @@
-- 👋 Hi, I’m Ahmed Rami Belghuith, but you can call me Rami!  
-- 👀 I’m interested in **Data Engineering**, **AI Development**, and **Data Science Projects**.  
-- 🌱 I’m currently learning **Generative AI**, **LLMOps**, and exploring advanced concepts in **Data Science**.  
-- 💞️ I’m looking to collaborate on **AI-powered tools**, **data-driven projects**, and **open-source contributions** related to **machine learning**, **big data**, or **DevOps automation**.  
-- 📫 How to reach me:  
-  - 📧 Email: ahmedramibelguith@gmail.com  
-  - 💼 [LinkedIn](https://linkedin.com/in/ahmedramibelguith)  
-  - 🐦 Twitter: [@rami4real](https://twitter.com/rami4real)  
+# Hey, I'm Ahmed Rami Belghuith 👋
 
-- ⚡ Fun fact: I’ve participated in both tech challenges and humanitarian efforts, blending a passion for innovation with a heart for making a difference!  
+📍 Based in Paris, France.
 
-Feel free to explore my repositories and reach out if you're interested in collaborating!
+I started with data, moved into AI, and ended up working somewhere between the two. I'm an AI and Data Engineer with experience in both product development and consulting.
 
+🎓 MSc in Artificial Intelligence and Data Science, University of Montpellier, with an engineering background in Data Engineering.
 
-<!---
-rami4real/rami4real is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🛠️ What's in my toolbox?
+
+- **Programming:** Python, SQL, Java, JavaScript, TypeScript
+- **AI & Agents:** LLMs, RAG, LangChain, LangGraph, MCP, A2A, Text-to-SQL
+- **Machine Learning:** PyTorch, TensorFlow, Scikit-learn
+- **Data & MLOps:** OpenSearch, Kafka, Airflow, Databricks, MLflow, Docker
+- **Cloud:** Azure, AWS, GCP
+
+### 🧪 What's on this GitHub?
+
+A mix of personal projects, academic work and experiments. Some are finished, others are still evolving.
+
+Browse the code, break things, fork what you find useful. If you spot something that could be done better, I'm all ears.
+
+### 💬 Beyond the code
+
+I speak Arabic, French and English. Pick whichever works for you.
+
+Have an interesting problem, a project idea or just a technical question? My inbox is open.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/ahmedramibelghuith/) · 📬 [Email](mailto:belghuith.ahmedrami@gmail.com)
